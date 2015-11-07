@@ -3,4 +3,4 @@
  * [[概要]]([マニュアル本体](http://docs.mitk.org/nightly/Overview.html))
  * [[エンドユーザ用マニュアル]]([マニュアル本体](http://docs.mitk.org/nightly/UserManualPortal.html))
  * [[開発者用マニュアル]]([マニュアル本体](http://docs.mitk.org/nightly/DeveloperManualPortal.html))
- * [[API Reference]]([マニュアル本体](http://docs.mitk.org/nightly/usergroup0.html))
+ * API Reference([マニュアル本体](http://docs.mitk.org/nightly/usergroup0.html))
