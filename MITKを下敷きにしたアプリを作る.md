@@ -1,7 +1,11 @@
 * MTIKプロジェクトを作る([本体マニュアル](http://docs.mitk.org/nightly/HowToNewProject.html))
 * 始めよう
- * 
+ * 下書きにできるものが２つある。Plugin-generatorとProject-template
+ * この２つを使えば、コンパイルはしなくてよい！
 * 事前準備
+ * MITKに必要なものはすべて必要
 * ソース置き場ディレクトリを作る
+ * Plugin-generatorを使う場合はコマンドラインで作る。[本体マニュアル](http://docs.mitk.org/nightly/NewPluginPage.html$NewPluginWithProject)
+ * Project-templateを使う場合は、テンプレートをダウンロードして解凍すると、それがソース置き場ディレクトリ
 * バイナリをCMakeで作る
 * [[作成チュートリアル]]：ステップ0からステップ10で作ってみる([本体マニュアル](http://docs.mitk.org/nightly/TutorialPage.html))
