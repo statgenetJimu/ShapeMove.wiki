@@ -9,7 +9,7 @@
  * データのマネジメントの仕方
   * DataNodesと呼ぶひと塊に納める。画像、表面というデータの塊、など、扱うものはすべてBaseDataクラスを継承したクラスとして定義する
  * Reader/Writer
-  * 画像を読み取り処理して書き出す→[本体マニュアル](docs.mitk.org/nightly/ReaderWriterPage.html)
+  * 画像を読み取り処理して書き出す→[本体マニュアル](http://docs.mitk.org/nightly/ReaderWriterPage.html)
 * レンダリング(画像の描き方)について
 
 * アプリを使うときのインターラクティブ操作について
