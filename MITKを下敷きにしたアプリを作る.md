@@ -8,4 +8,7 @@
  * Plugin-generatorを使う場合はコマンドラインで作る。[本体マニュアル](http://docs.mitk.org/nightly/NewPluginPage.html$NewPluginWithProject)
  * Project-templateを使う場合は、テンプレートをダウンロードして解凍すると、それがソース置き場ディレクトリ
 * バイナリをCMakeで作る
+ * 普通にビルド用のディレクトリを切って、そこからcmakeするだけ、と書いてある
+ * と、言うことは、テンプレート内にCMakeLists.txtがある、ということなのだろう…
+ * 他のプラグインを使いながら…という場合には、cmakeのときに使うものが呼び出されるようにしないといけない
 * [[作成チュートリアル]]：ステップ0からステップ10で作ってみる([本体マニュアル](http://docs.mitk.org/nightly/TutorialPage.html))
