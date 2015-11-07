@@ -1,5 +1,6 @@
 * コーディングについて
-
+ * ITKと大体同じ
+ * 書き方の基準マニュアルあり→[MITKスタイルガイドと技術的なこと](docs.mitk.org/nightly/StyleGuideAndNotesPage.html)
 * データの持ち方について
 
 * レンダリング(画像の描き方)について
