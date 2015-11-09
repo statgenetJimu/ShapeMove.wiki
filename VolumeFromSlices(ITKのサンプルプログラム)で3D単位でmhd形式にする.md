@@ -8,3 +8,4 @@
 * [mhdファイル例](https://github.com/statgenetJimu/ShapeMove/blob/master/Data/CellSim/T1.mhd)
 * NDims=3 (3次元)であること、ElementDataFile = T1.raw　とT1.rawファイルを読み込ませる指定になっていることに注意する
 * この後は[[手作業(もしくはシェル操作)で複数の3D単位のmhd形式rawファイルをまとめるmhdファイルを作る]]へ
+* さらに3D画像の一つ一つにVolumeRendering を施すこともできる。それはVTKのExample [SmartVolumeMapper](http://www.vtk.org/Wiki/VTK/Examples/Cxx/VolumeRendering/SmartVolumeMapper)でできるはず
