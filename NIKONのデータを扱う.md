@@ -1,4 +1,4 @@
-* NIKONの顕微鏡から拡張子がnd2と言うファイルが得られます。サンプルがここにあります。
+* NIKONの顕微鏡から拡張子がnd2と言うファイルが得られます。サンプルがここ http://2.gigafile.nu/e4e996e2fba28c08edd0e868edb2b3c2e-1115 にあります。
 
 * nd2ファイルを眺めるにはNIS-elementsというビューアが使えます(http://www.nikoninstruments.com/Products/Software/NIS-Elements-Advanced-Research/NIS-Elements-Viewer　からダウンロード)
 
