@@ -1,5 +1,5 @@
 * MITKの構成
- * [この図](http://docs.mitk.org/nightly/MitkOverview.pnghttp://docs.mitk.org/nightly/MitkOverview.png)を見て構成を理解する
+ * [この図](http://docs.mitk.org/nightly/MitkOverview.png)を見て構成を理解する
  * ITK,VTK,CTK,Qtを基礎とする
  * ITKは画像のハンドリングをする、セグメンテーションもする
  * VTKは視覚化機能を提供する
